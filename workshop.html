@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Modern Landing Page</title>
+    <style>
+      body {
+        min-height: 100vh;
+        background: #f8fafc;
+      }
+      .hero {
+        min-height: 88vh;
+        background: linear-gradient(135deg, #3b82f6 0%, #0ea5e9 60%, #14b8a6 100%);
+        color: #ffffff;
+      }
+      .hero .card {
+        background: rgba(255,255,255,.12);
+        border: none;
+      }
+      .feature-icon {
+        width: 3rem;
+        height: 3rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: .75rem;
+        background: rgba(14,165,233,.15);
+        color: #0ea5e9;
+        font-size: 1.5rem;
+      }
+      .card-modern {
+        border: none;
+        border-radius: 1.25rem;
+      }
+      .card-modern:hover {
+        transform: translateY(-6px);
+        transition: transform .25s ease;
+      }
+      .footer {
+        background: #0f172a;
+        color: #cbd5e1;
+      }
+      .footer a {
+        color: #e2e8f0;
+      }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark px-4 py-3 position-absolute top-0 start-0 end-0 z-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Aurora</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav align-items-lg-center gap-2">
+                    <li class="nav-item"><a class="nav-link text-white" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#work">Showcase</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="btn btn-outline-light btn-sm rounded-pill" href="#">Get started</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero d-flex align-items-center">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <p class="text-uppercase text-white-50 mb-3 fw-semibold">Launch faster, grow smarter</p>
+                    <h1 class="display-5 fw-bold mb-4">สร้างเว็บสวย ๆ ได้ง่ายด้วยโซลูชันทันสมัย</h1>
+                    <p class="lead text-white-75 mb-4">ออกแบบประสบการณ์ออนไลน์ที่โดดเด่น พร้อมส่วนประกอบสำเร็จรูปและระบบตอบสนองที่ใช้งานได้ดีบนทุกอุปกรณ์</p>
+                    <div class="d-flex justify-content-center justify-content-lg-start gap-2 flex-wrap">
+                        <a href="#" class="btn btn-light btn-lg rounded-pill px-4">เริ่มใช้งาน</a>
+                        <a href="#" class="btn btn-outline-light btn-lg rounded-pill px-4">ดูรายละเอียด</a>
+                    </div>
+                </div>
+                <div class="col-lg-5 offset-lg-1 mt-5 mt-lg-0">
+                    <div class="card shadow-lg rounded-4 border-0 p-4">
+                        <div class="d-flex align-items-center justify-content-between mb-4">
+                            <div>
+                                <h6 class="text-white mb-1">Analytics</h6>
+                                <p class="text-white-50 mb-0">Realtime dashboard</p>
+                            </div>
+                            <span class="badge bg-white text-primary">New</span>
+                        </div>
+                        <img src="https://via.placeholder.com/500x320?text=Dashboard+Preview" alt="Dashboard preview" class="img-fluid rounded-4 mb-3">
+                        <div class="row text-center text-white-75">
+                            <div class="col">
+                                <p class="mb-1 small">Active users</p>
+                                <h5 class="mb-0">32.8K</h5>
+                            </div>
+                            <div class="col">
+                                <p class="mb-1 small">Conversion</p>
+                                <h5 class="mb-0">18.4%</h5>
+                            </div>
+                            <div class="col">
+                                <p class="mb-1 small">Retention</p>
+                                <h5 class="mb-0">92%</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <p class="text-uppercase text-primary fw-semibold mb-2">Features</p>
+                    <h2 class="fw-bold">Everything you need to build a stunning landing page</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-modern shadow-sm h-100 p-4">
+                        <div class="feature-icon mb-3">✓</div>
+                        <h5>Responsive layout</h5>
+                        <p class="text-muted">ออกแบบให้แสดงผลสวยในทุกขนาดหน้าจอ ตั้งแต่มือถือจนถึงจอขนาดใหญ่</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-modern shadow-sm h-100 p-4">
+                        <div class="feature-icon mb-3">⚡</div>
+                        <h5>Fast performance</h5>
+                        <p class="text-muted">โค้ดที่เบาและเรียบง่าย ช่วยให้หน้าเว็บโหลดเร็วและมีประสิทธิภาพสูง</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-modern shadow-sm h-100 p-4">
+                        <div class="feature-icon mb-3">🎨</div>
+                        <h5>Modern design</h5>
+                        <p class="text-muted">สไตล์ทันสมัย พร้อมองค์ประกอบสะอาดตาและสีสันที่กลมกลืน</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-end mb-4">
+                <div class="col-lg-8">
+                    <h3 class="fw-bold">Showcase</h3>
+                    <p class="text-muted mb-0">ตัวอย่างงานและส่วนประกอบที่ออกแบบเพื่อธุรกิจของคุณ</p>
+                </div>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+                <div class="col">
+                    <div class="card card-modern shadow-sm overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400?text=Project+1" class="card-img-top" alt="Project 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Project One</h5>
+                            <p class="card-text text-muted">ออกแบบหน้าแรกที่เรียบง่ายและดึงดูดสายตา</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-modern shadow-sm overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400?text=Project+2" class="card-img-top" alt="Project 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Two</h5>
+                            <p class="card-text text-muted">ส่วนแสดงฟีเจอร์ที่ชัดเจนและตอบโจทย์ผู้ใช้งาน</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-modern shadow-sm overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400?text=Project+3" class="card-img-top" alt="Project 3">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Three</h5>
+                            <p class="card-text text-muted">ภาพรวมข้อมูลและกราฟิกช่วยเพิ่มความน่าเชื่อถือ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-modern shadow-sm overflow-hidden">
+                        <img src="https://via.placeholder.com/600x400?text=Project+4" class="card-img-top" alt="Project 4">
+                        <div class="card-body">
+                            <h5 class="card-title">Project Four</h5>
+                            <p class="card-text text-muted">คอลเลกชันตัวอย่างสำหรับไอเดียการออกแบบ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h2 class="fw-bold">Ready to start your next project?</h2>
+                    <p class="text-muted mb-4">สร้างหน้า Landing Page ที่สวยงามในเวลาอันรวดเร็ว พร้อมเครื่องมือที่ใช้งานง่ายและปรับแต่งได้ตามต้องการ</p>
+                    <a href="#" class="btn btn-primary btn-lg rounded-pill px-5">เริ่มเลย</a>
+                </div>
+                <div class="col-lg-4 offset-lg-1">
+                    <div class="card card-modern shadow-sm p-4">
+                        <h5 class="mb-3">Stay in touch</h5>
+                        <p class="text-muted">ลงทะเบียนเพื่อรับข่าวสารและอัปเดตล่าสุด</p>
+                        <form class="row g-3" id="contact">
+                            <div class="col-12">
+                                <label for="emailInput" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="emailInput" placeholder="name@example.com">
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary w-100 rounded-pill">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5 class="text-white">Aurora</h5>
+                    <p class="mb-0">สร้างเว็บสวยและทันสมัยด้วย Bootstrap</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="me-3 text-decoration-none">Privacy</a>
+                    <a href="#" class="text-decoration-none">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

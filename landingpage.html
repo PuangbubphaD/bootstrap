@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>กรมส่งเสริมเทคโนโลยีและนวัตกรรมภาครัฐ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .bg-gov-primary {
+            background-color: #0a335c; /* สีน้ำเงินราชการแบบโมเดิร์น */
+        }
+        .text-gov-primary {
+            color: #0a335c;
+        }
+        .bg-gov-gradient {
+            background: linear-gradient(135deg, #0a335c 0%, #1d64a6 100%);
+        }
+        .hero-section {
+            padding: 100px 0;
+            color: white;
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+        .btn-gov-primary {
+        background-color: #0a335c;
+        border-color: #0a335c;
+        }
+        .btn-gov-primary:hover,
+        .btn-gov-primary:focus {
+        background-color: #0d3f77;
+        border-color: #0d3f77;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-light py-1 border-bottom d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone me-1"></i> สายด่วน 1111</span>
+                <span class="text-muted"><i class="bi bi-envelope me-1"></i> contact@government.go.th</span>
+            </div>
+            <div class="d-flex align-items-center">
+                <div class="btn-group me-3" role="group" aria-label="Font size adjustment">
+                    <button type="button" class="btn btn-sm btn-outline-secondary py-0">A-</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary py-0">A</button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary py-0">A+</button>
+                </div>
+                <a href="#" class="text-decoration-none text-dark me-2">TH</a> | 
+                <a href="#" class="text-decoration-none text-muted ms-2">EN</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <i class="bi bi-shield-shaded text-gov-primary fs-2 me-2"></i>
+                <div>
+                    <span class="fw-bold d-block text-gov-primary lh-sm" style="font-size: 1.1rem;">กรมส่งเสริมเทคโนโลยี</span>
+                    <small class="text-muted" style="font-size: 0.8rem;">กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม</small>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center text-lg-start">
+                    <li class="nav-item"><a class="nav-link active fw-bold text-gov-primary" href="#">หน้าแรก</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">เกี่ยวกับองค์กร</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">บริการประชาชน</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ข่าวสาร/ประกาศ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">ติดต่อเรา</a></li>
+                </ul>
+                <div class="ms-lg-3 text-center">
+                    <a href="#" class="btn btn-gov-primary text-white rounded-pill px-4"><i class="bi bi-person-circle me-1"></i> เข้าสู่ระบบ</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section bg-gov-gradient text-center text-lg-start">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill fw-bold">E-Service เปิดให้บริการแล้ว</span>
+                    <h1 class="display-5 fw-bold mb-3">บริการภาครัฐ สะดวก รวดเร็ว โปร่งใส เพื่อประชาชน</h1>
+                    <p class="lead opacity-75 mb-4">เข้าถึงบริการดิจิทัล ดาวน์โหลดเอกสาร และติดตามสถานะคำร้องของคุณได้ในที่เดียว ตลอด 24 ชั่วโมง</p>
+                    
+                    <div class="bg-white p-2 rounded-3 shadow-sm d-flex flex-column flex-sm-row">
+                        <div class="input-group mb-2 mb-sm-0">
+                            <span class="input-group-text bg-transparent border-0 text-muted"><i class="bi bi-search"></i></span>
+                            <input type="text" class="form-control border-0" placeholder="ค้นหาบริการ, ประกาศรับสมัครงาน, แบบฟอร์ม...">
+                        </div>
+                        <button class="btn btn-warning fw-bold px-4 rounded-3 text-nowrap">ค้นหาข้อมูล</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block text-center">
+                    <i class="bi bi-laptop text-white-50" style="font-size: 15rem;"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold text-gov-primary">บริการยอดนิยม (e-Services)</h2>
+                <p class="text-muted">เลือกทำธุรกรรมออนไลน์ได้ทันที โดยไม่ต้องเดินทางมาที่สำนักงาน</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm service-card text-center p-4">
+                        <div class="mx-auto bg-primary-subtle text-gov-primary rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-file-earmark-text fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold card-title">ยื่นคำร้องออนไลน์</h5>
+                        <p class="card-text text-muted small">ยื่นเอกสารและคำขอรับบริการต่าง ๆ ผ่านระบบอิเล็กทรอนิกส์</p>
+                        <a href="#" class="mt-auto text-decoration-none text-gov-primary fw-bold">ใช้งานระบบ <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm service-card text-center p-4">
+                        <div class="mx-auto bg-success-subtle text-success rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-check2-circle fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold card-title">ตรวจสอบสถานะ</h5>
+                        <p class="card-text text-muted small">ติดตามสถานะใบคำขออนุมัติ/อนุญาต ด้วยเลขที่รับเรื่อง</p>
+                        <a href="#" class="mt-auto text-decoration-none text-success fw-bold">ตรวจสอบทีนี่ <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm service-card text-center p-4">
+                        <div class="mx-auto bg-warning-subtle text-warning-emphasis rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-download fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold card-title">ดาวน์โหลดแบบฟอร์ม</h5>
+                        <p class="card-text text-muted small">ศูนย์รวมแบบฟอร์ม คำขอ และคู่มือสำหรับประชาชน</p>
+                        <a href="#" class="mt-auto text-decoration-none text-warning-emphasis fw-bold">ดาวน์โหลด <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow-sm service-card text-center p-4">
+                        <div class="mx-auto bg-info-subtle text-info-emphasis rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 70px; height: 70px;">
+                            <i class="bi bi-chat-square-dots fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold card-title">ร้องเรียน/เสนอแนะ</h5>
+                        <p class="card-text text-muted small">ช่องทางรับฟังความคิดเห็นและแจ้งเรื่องร้องเรียนการทุจริต</p>
+                        <a href="#" class="mt-auto text-decoration-none text-info-emphasis fw-bold">แจ้งเรื่อง <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                    <h2 class="fw-bold text-gov-primary mb-0">ข่าวสารและประชาสัมพันธ์</h2>
+                    <p class="text-muted mb-0">อัปเดตความเคลื่อนไหว กิจกรรม และประกาศสำคัญ</p>
+                </div>
+                <a href="#" class="btn btn-outline-secondary d-none d-md-block">ดูข่าวทั้งหมด</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center rounded-top" style="height: 200px;">
+                            <span class="text-muted">[รูปภาพข่าวประชาสัมพันธ์]</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-gov-primary mb-2">ข่าวประชาสัมพันธ์</span>
+                            <h5 class="card-title fw-bold"><a href="#" class="text-decoration-none text-dark link-primary">เปิดตัวระบบลงทะเบียนองค์กรดิจิทัลยุคใหม่ เข้าถึงบริการไวกว่าเดิม</a></h5>
+                            <p class="card-text text-muted small">กรมส่งเสริมเทคโนโลยีฯ พัฒนาระบบการพิสูจน์และยืนยันตัวตน เพื่ออำนวยความสะดวกให้ผู้ประกอบการ...</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 text-muted small pb-3">
+                            <i class="bi bi-calendar3 me-1"></i> 17 มิถุนายน 2026
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center rounded-top" style="height: 200px;">
+                            <span class="text-muted">[รูปภาพประกาศรับสมัครงาน]</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-danger mb-2">สมัครงาน/จัดซื้อจัดจ้าง</span>
+                            <h5 class="card-title fw-bold"><a href="#" class="text-decoration-none text-dark link-primary">ประกาศรับสมัครบุคคลเพื่อเลือกสรรเป็นพนักงานราชการทั่วไป จำนวน 5 อัตรา</a></h5>
+                            <p class="card-text text-muted small">เปิดรับสมัครตำแหน่งนักวิเคราะห์นโยบายและแผน และนักวิชาการคอมพิวเตอร์ ตั้งแต่วันนี้ถึงวันที่ 30 มิ.ย. นี้</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 text-muted small pb-3">
+                            <i class="bi bi-calendar3 me-1"></i> 15 มิถุนายน 2026
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="bg-secondary text-white d-flex align-items-center justify-content-center rounded-top" style="height: 200px;">
+                            <span class="text-muted">[รูปภาพข่าวจัดซื้อจัดจ้าง]</span>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">จัดซื้อจัดจ้าง</span>
+                            <h5 class="card-title fw-bold"><a href="#" class="text-decoration-none text-dark link-primary">ประกวดราคาจ้างเหมาพัฒนาระบบคลาวด์กลางภาครัฐ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์</a></h5>
+                            <p class="card-text text-muted small">ผู้สนใจสามารถดาวน์โหลดเอกสารประกวดราคาผ่านระบบ e-GP ได้ตั้งแต่วันที่ระบุในประกาศ...</p>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 text-muted small pb-3">
+                            <i class="bi bi-calendar3 me-1"></i> 12 มิถุนายน 2026
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4 d-md-none">
+                <a href="#" class="btn btn-outline-secondary w-100">ดูข่าวทั้งหมด</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gov-primary text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 border-bottom pb-4 mb-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3">กรมส่งเสริมเทคโนโลยีและนวัตกรรมภาครัฐ</h5>
+                    <p class="small opacity-75">เลขที่ 999 ถนนแจ้งวัฒนะ แขวงทุ่งสองห้อง เขตหลักสี่ กรุงเทพมหานคร 10210</p>
+                    <p class="small opacity-75 mb-0"><i class="bi bi-telephone me-2"></i>โทรศัพท์: 0 2123 4567</p>
+                    <p class="small opacity-75"><i class="bi bi-printer me-2"></i>โทรสาร: 0 2123 4568</p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h6 class="fw-bold mb-3">ลิงก์ที่เป็นประโยชน์</h6>
+                    <ul class="list-unstyled small opacity-75">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">ศูนย์ข้อมูลข่าวสารราชการ</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">การประเมินคุณธรรมและความโปร่งใส (ITA)</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">นโยบายความเป็นส่วนตัว (PDPA)</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">แผนผังเว็บไซต์</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-2">
+                    <h6 class="fw-bold mb-3">หน่วยงานที่เกี่ยวข้อง</h6>
+                    <ul class="list-unstyled small opacity-75">
+                        <li class="mb-2"><a href="https://www.thaigov.go.th" target="_blank" class="text-white text-decoration-none">รัฐบาลไทย</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">กระทรวงดิจิทัลฯ</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">สำนักงานพัฒนารัฐบาลดิจิทัล</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 text-center text-lg-start">
+                    <h6 class="fw-bold mb-3">ติดตามเรา</h6>
+                    <div class="d-flex justify-content-center justify-content-lg-start gap-3 fs-4 mb-3">
+                        <a href="#" class="text-white opacity-75 hover-opacity-100"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-opacity-100"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="text-white opacity-75 hover-opacity-100"><i class="bi bi-line"></i></a>
+                    </div>
+                    <div class="d-flex gap-2 justify-content-center justify-content-lg-start">
+                        <span class="badge bg-light text-dark p-2">ITA ลำดับ A+</span>
+                        <span class="badge bg-light text-dark p-2">W3C WCAG</span>
+                    </div>
+                </div>
+            </div>
+            <div class="row small opacity-50">
+                <div class="col-md-6 text-center text-md-start">
+                    © 2026 กรมส่งเสริมเทคโนโลยีและนวัตกรรมภาครัฐ. สงวนลิขสิทธิ์
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    จำนวนผู้เข้าชมเว็บไซต์วันนี้: 1,234 | ทั้งหมด: 567,890
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
